@@ -1,0 +1,8 @@
+{
+  "name": "Laravel 13 + PHP 8.5 + PostgreSQL",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "app",
+  "workspaceFolder": "/var/www/html",
+  "remoteUser": "vscode",
+  "forwardPorts": [8000, "pgsql:5432"]
+}
