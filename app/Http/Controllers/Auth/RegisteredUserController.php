@@ -62,7 +62,7 @@ class RegisteredUserController extends Controller
             }
 
             throw ValidationException::withMessages([
-                'email' => 'The email has already been taken.',
+                'email' => 'Email sudah digunakan.',
             ]);
         }
 

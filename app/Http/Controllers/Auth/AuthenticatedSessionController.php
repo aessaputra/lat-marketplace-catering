@@ -25,7 +25,7 @@ class AuthenticatedSessionController extends Controller
 
         if (! Auth::attempt($credentials)) {
             throw ValidationException::withMessages([
-                'email' => 'These credentials do not match our records.',
+                'email' => 'Email atau kata sandi tidak cocok.',
             ]);
         }
 

@@ -1,9 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Login')
+@section('title', 'Masuk')
 
 @section('content')
-    <h1>Login</h1>
+    <h1>Masuk</h1>
 
     @if ($errors->any())
         <div class="errors">
@@ -22,12 +22,12 @@
             <input type="email" name="email" value="{{ old('email') }}" required>
         </label>
 
-        <label>Password
+        <label>Kata sandi
             <input type="password" name="password" required>
         </label>
 
-        <button type="submit">Login</button>
+        <button type="submit">Masuk</button>
     </form>
 
-    <p>New here? <a href="/register">Register</a></p>
+    <p>Belum punya akun? <a href="/register">Daftar</a></p>
 @endsection

@@ -57,10 +57,10 @@ class AuthenticationTest extends TestCase
         $this->get('/dashboard')->assertRedirect('/login');
     }
 
-    public function test_authenticated_user_can_view_dashboard(): void
+    public function test_authenticated_user_is_redirected_to_their_portal(): void
     {
-        $user = User::factory()->create();
+        $user = User::factory()->office()->create();
 
-        $this->actingAs($user)->get('/dashboard')->assertOk();
+        $this->actingAs($user)->get('/dashboard')->assertRedirect('/office/dashboard');
     }
 }

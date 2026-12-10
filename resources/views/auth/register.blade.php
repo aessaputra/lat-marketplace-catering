@@ -1,9 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Register')
+@section('title', 'Daftar')
 
 @section('content')
-    <h1>Register</h1>
+    <h1>Daftar</h1>
 
     @if ($errors->any())
         <div class="errors">
@@ -18,7 +18,7 @@
     <form method="POST" action="/register">
         @csrf
 
-        <label>Account name
+        <label>Nama akun
             <input type="text" name="name" value="{{ old('name') }}" required>
         </label>
 
@@ -26,35 +26,35 @@
             <input type="email" name="email" value="{{ old('email') }}" required>
         </label>
 
-        <label>Password
+        <label>Kata sandi
             <input type="password" name="password" required>
         </label>
 
-        <label>Confirm password
+        <label>Konfirmasi kata sandi
             <input type="password" name="password_confirmation" required>
         </label>
 
-        <label>Role
+        <label>Peran
             <select name="role" required>
-                <option value="office" @selected(old('role') === 'office')>Office</option>
+                <option value="office" @selected(old('role') === 'office')>Kantor</option>
                 <option value="merchant" @selected(old('role') === 'merchant')>Merchant</option>
             </select>
         </label>
 
-        <label>Company name
+        <label>Nama perusahaan
             <input type="text" name="company_name" value="{{ old('company_name') }}" required>
         </label>
 
-        <label>Phone
+        <label>Nomor telepon
             <input type="text" name="phone" value="{{ old('phone') }}" required>
         </label>
 
-        <label>Address
+        <label>Alamat
             <input type="text" name="address" value="{{ old('address') }}" required>
         </label>
 
-        <button type="submit">Register</button>
+        <button type="submit">Daftar</button>
     </form>
 
-    <p>Already registered? <a href="/login">Login</a></p>
+    <p>Sudah punya akun? <a href="/login">Masuk</a></p>
 @endsection
